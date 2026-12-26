@@ -13,6 +13,7 @@ This library includes the Japanese model.
 ## Installation
 
 In the Arduino IDE, open the Library Manager, search for **TinyKW_JA** and click Install.
+To use a different language, select the matching library `TinyKW_<lang>`.
 
 ## Usage
 
